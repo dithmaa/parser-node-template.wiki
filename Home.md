@@ -1,0 +1,2 @@
+Welcome to the parser-node-template wiki!
+This github repository contains three scripts, which a little simmilar, but a little different. Each script must parse for example "Chokolates" from defined online store. For instance, there is online store called Absolut (or tgabsolut), which is most needed and popular in my native city Ulan-Ude (it's place nearly Lake Baikal) and from this site a should take price and title data to compare it with other parsed sites like a "MegaTitan" and "Kdv"
